@@ -618,6 +618,8 @@ UTF-8 文本文件，文件头声明 `Content-Type: text/plain; charset=UTF-8`�
 
 ## 七、常见问题与排查表
 
+> **官方参考**：《缺氧》官网《故障排除指南》<https://www.workbuddy.cn/space/d/9Ue8OZ7vls4ekytAOk5tIY>。遇到游戏启动崩溃、Mod 无法加载或文件缺失等通用问题时，先按官方指南检查游戏环境，再对照下表定位本 Mod 的具体问题。
+
 
 
 | 现象 / 日志                                                                                        | 根因                                                                   | 正确处理                                                                             |
