@@ -93,6 +93,8 @@
 
 ### 2.3 日志排查方法（Player.log）
 
+> **官方参考**：《缺氧》官网《故障排除指南》<https://www.workbuddy.cn/space/d/9Ue8OZ7vls4ekytAOk5tIY>（遇到游戏崩溃、Mod 加载失败、文件校验等通用问题时，可先对照官方指南排查，再结合下方 Player.log 定位本 Mod 的问题。）
+
 **日志位置：**
 
 ```
