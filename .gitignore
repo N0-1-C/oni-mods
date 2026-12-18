@@ -1,0 +1,11 @@
+# Visual Studio / MSBuild
+.vs/
+obj/
+bin/
+*.pdb
+*.user
+*.suo
+
+# 系统文件
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "STRINGS.BUILDINGS.PREFABS.GASHEATREGULATOR.NAME"
+msgstr "气体恒温调节器"
+
+msgid "STRINGS.BUILDINGS.PREFABS.GASHEATREGULATOR.DESC"
+msgstr "一台可以直接改写管道气体温度的热交换装置。把气体管道接入左下角进气口和右下角出气口并通电，选中建筑后在右侧面板拖动滑条设定目标温度，气体经过一次就会被调整为设定值。"
+
+msgid "STRINGS.BUILDINGS.PREFABS.GASHEATREGULATOR.EFFECT"
+msgstr "出气温度精确等于面板设定值（一次经过直接到位，不限速）。气体从左下口进、右下口出，耗电 1W，可接自动化信号控制启停。调温所需热量由建筑自身承担：加热气体时建筑降温，冷却气体时建筑升温，超过 1000°C 会过热损坏。可设定范围：-272°C ~ 1726°C。"
