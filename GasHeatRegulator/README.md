@@ -49,6 +49,7 @@ GasHeatRegulator/
 ├── mod_info.yaml                        # Mod 元数据（APIVersion 2, build 766861）
 ├── libs/PLib.dll                        # 编译引用
 ├── strings/zh-CN.po                     # 中文本地化文本
+├── docs/                                # 项目过程记录与复现指导文档
 ├── README.md
 └── Source/
     ├── GasHeatRegulator.csproj          # .NET Framework 4.8 工程
@@ -58,6 +59,11 @@ GasHeatRegulator/
     ├── Patches/RegisterBuildingPatch.cs # 注册：建筑/文本/科技/侧屏
     └── UI/GasHeatRegulatorSideScreen.cs # PLib 控制面板侧屏
 ```
+
+## 文档
+
+- [项目创建过程记录（含完整源码附录）](docs/GasHeatRegulator_项目创建过程记录.md)
+- [无源码复现指导（供 Agent 从零实现）](docs/GasHeatRegulator_复现指导.md)
 
 ## 实现原理
 
